@@ -1,0 +1,133 @@
+<!-- Use this page as the index for your project -->
+
+<!-- ADDING CUSTOM CSS - Add your custom CSS or Sass in /app/assets/sass/main.scss -->
+
+<!-- Extends the layout from /views/layout.html -->
+{% extends 'layout.html' %}
+<!-- 
+  In /views/layout.html you can:
+    - change the header and footer 
+    - add custom CSS and JavaScript
+-->
+
+<!-- Set the page title -->
+{% block pageTitle %}
+  Overseas Healthcare Service RINA - Create H002 - Response to notification/request for information - Negative response to request
+{% endblock %}
+
+<!-- For adding a breadcrumb -->
+<!-- Code examples can be found at https://service-manual.nhs.uk/design-system/components/breadcrumbs -->
+{% block beforeContent %}
+{% endblock %}
+
+<!-- For adding a back link -->
+<!-- Code examples can be found at https://service-manual.nhs.uk/design-system/components/back-link -->
+{% block outerContent %}
+{% endblock %}
+
+<!-- For adding page content -->
+<!-- Page layout code can be found at https://service-manual.nhs.uk/design-system/styles/layout -->
+{% block content %}
+<div class="nhsBSA-sidebar-container ul-no-breadcrumbs">
+    <div class="nhsBSA-sidebar-wrapper">
+
+        <!-- content - start -->
+
+        <div class="nhsBSA-sidebar-content">
+            <div class="nhsuk-grid-column-three-quarters ul-padding-left-lrg">
+
+              <div class="nhsuk-grid-row nhsuk-u-margin-bottom-9">
+                <div class="nhsuk-grid-column-full">
+                    <div class="nhsuk-back-link">
+                        <a class="nhsuk-back-link__link" href="javascript:history.go(-1)">
+                        <svg class="nhsuk-icon nhsuk-icon__chevron-left" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true" height="24" width="24">
+                          <path d="M8.5 12c0-.3.1-.5.3-.7l5-5c.4-.4 1-.4 1.4 0s.4 1 0 1.4L10.9 12l4.3 4.3c.4.4.4 1 0 1.4s-1 .4-1.4 0l-5-5c-.2-.2-.3-.4-.3-.7z"></path>
+                        </svg>
+                        Go back</a>
+                    </div>
+                </div>
+              </div>
+
+                <div class="nhsuk-grid-row">
+                      <div class="nhsuk-grid-column-full">
+
+                        <span class="nhsuk-caption-l">
+                          Create H002 - Response to notification/request for information
+                          <span class="nhsuk-u-visually-hidden"> - </span>
+                        </span>
+                        
+                        <div class="nhsuk-grid-row">
+                            <div class="nhsuk-grid-column-full">
+                              
+                                <h1 class="nhsuk-heading-xl nhsuk-u-margin-bottom-5">
+                                    Negative response to requested information (optional) 
+                                </h1>                    
+                            </div>  
+                        </div>
+                      </div>
+
+                      <ol class="nhsuk-breadcrumb__list manage-case-list">
+                        <li class="nhsuk-breadcrumb__item dropdown">
+                          <a href="#" class="dropdown__toggle-button" style= "background-color: #f0f4f5;">Skip links to other pages</a>
+                          <div class="dropdown-content reposition-left-menu" style= "background-color: #f0f4f5;">
+                            <a href="h002-short-cut-link-personal" role="menuitem">Personal information</a>
+                            <a href="h002-short-cut-link-address" role="menuitem">Address</a>
+                            <a href="h002-short-cut-link-request" role="menuitem">Response to personal information request</a>
+                            <a href="h002-short-cut-link-pin" role="menuitem">Request to sector PIN request</a>
+                            <a href="h002-short-cut-link-positive" role="menuitem">Positive response to requested information</a>
+                            <a href="h002-short-cut-link-additional" role="menuitem">Additional information</a>
+                            <a href="h002-short-cut-link-documents" role="menuitem">Documents</a>
+                          </div>
+                        </li>
+                      </ol>
+                </div>
+ 
+                <h2 class="nhsuk-u-margin-top-9">Information we are unable to provide (optional)</h2>
+
+                <div class="nhsuk-form-group">
+                    <label class="nhsuk-label" for="example">
+                        The following document(s) (optional)
+                    </label>
+                    <textarea class="nhsuk-textarea nhsuk-input--width-20" id="example" name="example" rows="3" aria-describedby="example-hint"></textarea>
+                </div>
+
+                <div class="nhsuk-form-group">
+                    <label class="nhsuk-label" for="example">
+                        The following information (optional)
+                    </label>
+                    <textarea class="nhsuk-textarea nhsuk-input--width-20" id="example" name="example" rows="3" aria-describedby="example-hint"></textarea>
+                </div>
+
+                <div class="nhsuk-form-group">
+                    <label class="nhsuk-label" for="example">
+                        The following SED(s) (optional)
+                    </label>
+                    <input class="nhsuk-input nhsuk-input--width-20" id="example" name="example" type="text" value="">
+                </div>
+
+                <div class="nhsuk-form-group">
+                    <label class="nhsuk-label" for="example">
+                        Reasons (optional)
+                    </label>
+                    <textarea class="nhsuk-textarea nhsuk-input--width-20" id="example" name="example" rows="3" aria-describedby="example-hint"></textarea>
+                </div>
+
+                <a href="h002-short-cut-link-additional" title="Continue">
+                    <button class="nhsuk-button nhsuk-u-margin-top-6" data-module="nhsuk-button" type="submit">
+                    Continue
+                    </button>
+                </a>
+
+                <p><a href="sed-are-you-sure-x010">Cancel</a></p>
+
+                <p class="nhsuk-u-margin-top-9">SED API version: 0.16.3 build preview 1, Model version: 4.3.0</p>
+
+            </div>
+        </div>
+
+        <!-- content - end -->
+
+      
+    </div>
+</div>
+{% endblock %}
